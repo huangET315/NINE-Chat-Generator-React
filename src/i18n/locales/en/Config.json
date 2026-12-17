@@ -1,0 +1,14 @@
+{
+    "Config": {
+        "button": "Config",
+        "language": {
+            "header": "Language Setting",
+            "language": "Language"
+        },
+        "storage": {
+            "header": "Storage",
+            "quota": "{used}/{total} MiB used ({usedPercentage}%), {remain} MiB left",
+            "clear": "Clear Storage"
+        }
+    }
+}

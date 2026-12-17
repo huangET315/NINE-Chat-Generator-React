@@ -1,0 +1,12 @@
+{
+    "Chat": {
+        "banner": {
+            "defaultTitle": "标题",
+            "defaultSub": "副标题"
+        },
+        "typing": {
+            "text": "{typer} 正在输入",
+            "speakerSeperator": "、"
+        }
+    }
+}

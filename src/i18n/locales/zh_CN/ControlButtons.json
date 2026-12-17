@@ -1,0 +1,14 @@
+{
+    "ControlButtons": {
+        "header": "控制按钮",
+        "export": "导出场景",
+        "import": "导入场景",
+        "update": "更新场景",
+        "fontSize": "字体大小 ",
+
+        "play": "开始",
+        "pause": "暂停",
+        "resume": "恢复",
+        "stop": "停止"
+    }
+}

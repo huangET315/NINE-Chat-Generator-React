@@ -1,0 +1,144 @@
+{
+    "VariableTypes": {
+        "string": {
+            "name": "String",
+            "description": "A sequence of characters, used to represent text. Enclosed by double quotes (\").",
+            "examples": [
+                "\"Hello, World!\"",
+                "\"This is a string.\"",
+                "\"12345\""
+            ]
+        },
+        "number": {
+            "name": "Number",
+            "description": "A numeric value, can be decimal or integer.",
+            "examples": [
+                "3.1415926",
+                "42",
+                "-112358"
+            ]
+        },
+        "integer": {
+            "name": "Integer",
+            "description": "A whole number, commonly used to represent a count or index.",
+            "examples": [
+                "42",
+                "-112358"
+            ]
+        }
+    },
+
+    "CommandCategories": {
+        "Message": "Message",
+        "Control": "Control",
+        "Setting": "Setting"
+    },
+
+    "CommandList": {
+        "title": "Command List"
+    },
+
+    "CommandHelper": {
+        "parameters": {
+            "title": "Parameters",
+            "table": {
+                "parameter": "Parameter",
+                "type": "Type",
+                "description": "Description"
+            }
+        },
+        "notes": {
+            "title": "Notes"
+        }
+    },
+
+    "Commands": {
+
+        "speak": {
+            "description": "Let a speaker send a text message",
+
+            "parameters": {
+                "speakerID": {
+                    "description": "ID of the speaker"
+                },
+                "content": {
+                    "description": "The text content to be sent by the speaker",
+                    "example": "Hello, World!"
+                },
+                "typingSeconds": {
+                    "description": "The time in seconds the speaker will spend typing before sending the message",
+                    "example": 1.5
+                }
+            },
+
+            "notes": "If `content` is an empty string (which is `\"\"`), the speaker will type for the given `typingSeconds`but won't send any message.  \nIf `typingSeconds` is 0, the speaker will send the message immediately without typing."
+        },
+
+        "emote": {
+            "description": "Let a speaker send a emote / image",
+            "parameters": {
+                "speakerID": {
+                    "description": "ID of the speaker"
+                },
+                "emoteID": {
+                    "description": "ID of the emote"
+                }
+            }
+        },
+
+        "system": {
+            "description": "Send a system message",
+            "parameters": {
+                "content": {
+                    "description": "Text content of the message",
+                    "example": "\\\"Zero\\\" has left the chat"
+                }
+            }
+        },
+
+        "wait": {
+            "description": "Wait for a given time before executing the next command",
+            "parameters": {
+                "seconds": {
+                    "description": "Time to wait, in second",
+                    "example": 1.5
+                }
+            }
+        },
+
+        "setPOV": {
+            "description": "Set a speaker as POV of this chat, allowing their message to appear from right side and have highlited color",
+            "parameters": {
+                "speakerID": {
+                    "description": "ID of the speaker"
+                }
+            },
+            "notes": "This command is meant to be used only once before the first message"
+        },
+
+        "startTyping": {
+            "description": "Let a speaker start typing, this is only visually, so it won't block other commands",
+            "parameters": {
+                "speakerID": {
+                    "description": "ID of the speaker"
+                }
+            },
+            "notes": "This command is meant to be used with `stopTyping` command"
+        },
+
+        "stopTyping": {
+            "description": "Let a speaker stop typing, this is only visually, so it won't block other commands",
+            "parameters": {
+                "speakerID": {
+                    "description": "ID of the speaker"
+                }
+            },
+            "notes": "This command is meant to be used with `startTyping` command"
+        },
+
+        "jumpTo": {
+            "description": "If this command is used, after playing, commands will fastfoward to this line and pause automatically, every other command before it will be executed normally. This command is used to debug",
+            "notes": "This command is meant to be used only once. Only the last will work if multiples were presents"
+        }
+    }
+}

@@ -1,0 +1,144 @@
+{
+    "VariableTypes": {
+        "string": {
+            "name": "字符串",
+            "description": "字符序列，用于表示文本。用双引号 (\") 包围。",
+            "examples": [
+                "\"Hello, World!\"",
+                "\"这是一个字符串。\"",
+                "\"12345\""
+            ]
+        },
+        "number": {
+            "name": "数字",
+            "description": "数值，可以是小数或整数。",
+            "examples": [
+                "3.1415926",
+                "42",
+                "-112358"
+            ]
+        },
+        "integer": {
+            "name": "整数",
+            "description": "一个整数，通常用于表示计数或用作索引。",
+            "examples": [
+                "42",
+                "-112358"
+            ]
+        }
+    },
+
+    "CommandCategories": {
+        "Message": "消息",
+        "Control": "控制",
+        "Setting": "场景"
+    },
+
+    "CommandList": {
+        "title": "指令列表"
+    },
+
+    "CommandHelper": {
+        "parameters": {
+            "title": "参数",
+            "table": {
+                "parameter": "参数",
+                "type": "类型",
+                "description": "描述"
+            }
+        },
+        "notes": {
+            "title": "备注"
+        }
+    },
+
+    "Commands": {
+
+        "speak": {
+            "description": "让一名用户发出文字消息",
+
+            "parameters": {
+                "speakerID": {
+                    "description": "用户的ID"
+                },
+                "content": {
+                    "description": "用户发送的文本内容",
+                    "example": "Hello, World!"
+                },
+                "typingSeconds": {
+                    "description": "用户在消息发送前用来输入的时间（以秒为单位）",
+                    "example": 1.5
+                }
+            },
+
+            "notes": "如果 `content` 是一个空字符串（也就是`\"\"`），发言用户将在给定的 `typingSeconds` 时间中输入，但最终不会发送任何消息。  \n如果 `typingSeconds` 是 0，用户将立即发送消息且不会花时间输入。"
+        },
+
+        "emote": {
+            "description": "让一名用户发送一个表情或图片",
+            "parameters": {
+                "speakerID": {
+                    "description": "用户的ID"
+                },
+                "emoteID": {
+                    "description": "表情的ID"
+                }
+            }
+        },
+
+        "system": {
+            "description": "发送系统消息",
+            "parameters": {
+                "content": {
+                    "description": "消息的文本内容",
+                    "example": "\\\"Zero\\\"离开了聊天室"
+                }
+            }
+        },
+
+        "wait": {
+            "description": "在执行下一条指令前等待一段时间",
+            "parameters": {
+                "seconds": {
+                    "description": "等待时间，以秒为单位",
+                    "example": 1.5
+                }
+            }
+        },
+
+        "setPOV": {
+            "description": "将一名用户设置为本聊天的视角，使其消息从右侧显示并具有高亮颜色",
+            "parameters": {
+                "speakerID": {
+                    "description": "用户的ID"
+                }
+            },
+            "notes": "此指令只应该在任何消息发送前使用一次"
+        },
+
+        "startTyping": {
+            "description": "让一名用户开始输入，这仅仅是视觉效果，不会阻塞其他命令",
+            "parameters": {
+                "speakerID": {
+                    "description": "用户的ID"
+                }
+            },
+            "notes": "此指令只应该与 `stopTyping` 指令一起使用"
+        },
+
+        "stopTyping": {
+            "description": "让一名用户停止输入，这仅仅是视觉效果，不会阻塞其他命令",
+            "parameters": {
+                "speakerID": {
+                    "description": "用户的ID"
+                }
+            },
+            "notes": "此指令只应该与 `startTyping` 指令一起使用"
+        },
+
+        "jumpTo": {
+            "description": "如果此指令被使用，播放后会直接快进至这一行指令并自动暂停，期间的所有其他指令都会被正常执行。此指令用于调试",
+            "notes": "此指令只应该被使用一次，如果使用了多次则只有最后一个会生效"
+        }
+    }
+}

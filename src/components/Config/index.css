@@ -1,0 +1,45 @@
+.modal-overlay {
+    position: fixed;
+    inset: 0px;
+    background-color: rgba(255, 255, 255, 0.75);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal {
+    padding: 30px;
+    background-color: white;
+    border-radius: 20px;
+    border: 1px black solid;
+}
+
+.config-header {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin: 0.5rem;
+    text-align: center;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+td.center {
+    text-align: center;
+}
+
+tr.half td:nth-child(1) {
+    width: 50%;
+    text-align: right;
+}
+tr.half td:nth-child(2) {
+    width: 50%;
+    text-align: left;
+}
+
+tr.underline td {
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid black;
+}

@@ -1,0 +1,31 @@
+{
+    "CommandError": {
+        "parser": {
+            "general": "在解析第{lineNum}行时出现错误\n\n自动诊断： {diagnosis}\n\n原错误： {err}"
+        },
+
+        "diagnosis": {
+            "range": {
+                "speaker": "\"{got}\"不是可用的用户ID",
+                "emote": "\"{got}\"不是可用的表情ID"
+            },
+            "type": {
+                "typeError": "{paramName}的类型应该是{shouldBe}，但却收到了一个类型为{got}的值"
+            },
+            "syntax": {
+                "cantBeParam": "所有的参数都必须放在命令内，且每个参数必须用英文逗号（,）隔开",
+                "endQuoteUsedAtStart": "一个后引号（例如 ”）被用作为了字符串的开头",
+                "commandNesting": "命令无法被放在另一个命令内，请确保上一个命令用括号正确的括了起来",
+                "invalidCommandName": "命令名称不可用，也许是拼错了？",
+                "wildLeftBracket": "左括号只能在命令后使用以包裹这个命令的参数",
+                "bracketNesting": "括号不能被放在另一对括号中",
+                "wildRightBracket": "右括号只能被用于包裹一个命令的所有参数",
+                "needMoreParam": "缺少参数，这个命令一共需要{shouldBe}个参数，但只收到了{got}个，查看这个指令的帮助文档来了解这个指令的所有参数",
+                "shouldBeParam": "是否忘记填充某个参数？请检查一下是否有括号紧挨着逗号，或多个逗号直接相邻的情况",
+                "wildComma": "逗号只能被放在括号内，用于分隔命令的所有参数",
+                "extraParamGiven": "多余的参数，这个命令只需要{shouldBe}个参数，但一共收到了{got}个，查看这个指令的帮助文档来了解这个指令的所有参数"
+            },
+            "fail": "无法诊断这个错误"
+        }
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "Config": {
+        "button": "设置",
+        "language": {
+            "header": "语言设置",
+            "language": "语言"
+        },
+        "storage": {
+            "header": "存储",
+            "quota": "已使用 {used}/{total} MiB ({usedPercentage}%)，剩余 {remain} MiB",
+            "clear": "清空存储"
+        }
+    }
+}

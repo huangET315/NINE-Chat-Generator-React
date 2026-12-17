@@ -1,0 +1,58 @@
+{
+    "Setting": {
+        "title": {
+            "header": "标题设置",
+            "title": "标题：",
+            "sub": "副标题："
+        },
+
+        "speaker": {
+            "header": "用户设置",
+            "add": "添加用户",
+            
+            "table": {
+                "header": {
+                    "id": "ID",
+                    "name": "名称",
+                    "avatar": "头像",
+                    "options": "选项"
+                }
+            },
+
+            "form": {
+                "id": "ID",
+                "idDupError": "ID不可与现有用户的ID重复",
+                "name": "名称",
+                "avatar": "头像"
+            }
+        },
+
+        "emote": {
+            "header": "表情设置",
+            "add": "添加表情",
+
+            "table": {
+                "header": {
+                    "id": "ID",
+                    "emote": "表情",
+                    "options": "选项"
+                }
+            },
+
+            "form": {
+                "id": "ID",
+                "idDupError": "ID不可与现有表情的ID重复",
+                "emote": "表情"
+            }
+        },
+
+        "form": {
+            "editConfirm": "确认",
+            "addConfirm": "添加",
+            "edit": "编辑",
+            "delete": "删除",
+            "moveUp": "上移",
+            "moveDown": "下移"
+        }
+    }
+}

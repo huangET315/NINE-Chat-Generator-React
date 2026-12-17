@@ -1,0 +1,31 @@
+{
+    "CommandError": {
+        "parser": {
+            "general": "An error occured when parsing line {lineNum}\n\nDiagnosis: {diagnosis}\n\nRaw Error: {err}"
+        },
+
+        "diagnosis": {
+            "range": {
+                "speaker": "\"{got}\" is not a valid speaker ID",
+                "emote": "\"{got}\" is not a valid emote ID"
+            },
+            "type": {
+                "typeError": "{paramName} supposed to be a {shouldBe}, instead a {got} value is given"
+            },
+            "syntax": {
+                "cantBeParam": "Parameters could only be placed in a command, and each parameters must be seperated by a comma (,)",
+                "endQuoteUsedAtStart": "A ending quote (e.g. ”) was used for the start of a string",
+                "commandNesting": "Command can not be placed in another command, make sure the previously command is properly enclosed by a bracket",
+                "invalidCommandName": "The command name is invalid, maybe it was spelled wrong?",
+                "wildLeftBracket": "Left bracket should only be used directly after a command to enclose it's parameters",
+                "bracketNesting": "Brackets could not be placed in another pair of brackets",
+                "wildRightBracket": "Right bracket should only be used to enclose a command's parameters",
+                "needMoreParam": "Missing parameters, need {shouldBe} in total but only got {got}, check the helper document for this command to learn more",
+                "shouldBeParam": "Did you accediently forgot to write a parameter? Check for any cases where a bracket is diretly placed next to a comma or comma placing next to each other",
+                "wildComma": "Comma should only be used in brackets to seperate parameters",
+                "extraParamGiven": "Extra parameters were given, this command only need {shouldBe} in total but got {got}, check the helper document for this command to learn more"
+            },
+            "fail": "Can not diagnosis this error"
+        }
+    }
+}

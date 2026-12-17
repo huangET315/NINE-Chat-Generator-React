@@ -1,0 +1,58 @@
+{
+    "Setting": {
+        "title": {
+            "header": "Title Setting",
+            "title": "Title: ",
+            "sub": "Subtitle: "
+        },
+
+        "speaker": {
+            "header": "Speaker Option",
+            "add": "Add Speaker",
+            
+            "table": {
+                "header": {
+                    "id": "ID",
+                    "name": "Name",
+                    "avatar": "Avatar",
+                    "options": "Options"
+                }
+            },
+
+            "form": {
+                "id": "ID",
+                "idDupError": "ID could not be the same as an existing speaker's ID",
+                "name": "Name",
+                "avatar": "Avatar"
+            }
+        },
+
+        "emote": {
+            "header": "Emote Option",
+            "add": "Add Emote",
+
+            "table": {
+                "header": {
+                    "id": "ID",
+                    "emote": "Emote",
+                    "options": "Options"
+                }
+            },
+
+            "form": {
+                "id": "ID",
+                "idDupError": "ID could not be the same as an existing emote's ID",
+                "emote": "Emote"
+            }
+        },
+
+        "form": {
+            "editConfirm": "Confirm",
+            "addConfirm": "Add",
+            "edit": "Edit",
+            "delete": "Remove",
+            "moveUp": "Move Up",
+            "moveDown": "Move Down"
+        }
+    }
+}

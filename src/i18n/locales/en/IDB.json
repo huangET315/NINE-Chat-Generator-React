@@ -1,0 +1,16 @@
+{
+    "IDB": {
+        "safeSet": {
+            "alert": "Failed to set the value of {key}, maybe the storage size limit has been reached?\nFull error: \n{err}"
+        },
+        "safePush": {
+            "alert": "Failed to update the value of {key}, maybe the storage size limit has been reached?\nFull error: {err}"
+        },
+        "importFromFile": {
+            "confirm": "WARNING: Import will override the setting you currently have (including title, all speakers and emotes, and code), are you sure?\nPress 'Ok' to continue"
+        },
+        "clearAll": {
+            "confirm": "WARNING: This operation will clear the setting you currently have (including title, all speakers and emotes, and code), are you sure?\nPress 'Ok' to continue"
+        }
+    }
+}

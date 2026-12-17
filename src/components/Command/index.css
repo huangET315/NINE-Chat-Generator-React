@@ -1,0 +1,87 @@
+.command-container {
+    display: flex;
+    width: 100%;
+    max-width: 700px;
+}
+
+.command-list {
+    width: fit-content;
+
+    height: fit-content;
+    max-height: 400px;
+
+    border-radius: 20px;
+    border: 1px black solid;
+
+    margin: 10px;
+    padding: 10px;
+
+    display: flex;
+    flex-direction: column;
+    flex: 0;
+}
+
+.command-list h2 {
+    margin: 0;
+    padding: 0;
+    user-select: none;
+    cursor: pointer;
+}
+
+.command-list-content {
+    min-height: 0;
+    overflow-y: scroll;
+}
+
+.command-list-content.collapse {
+    overflow-x: hidden;
+    opacity: 0;
+    width: 1px;
+}
+
+.command-list-content h3 {
+    margin: 0;
+    padding: 0;
+
+    margin-top: 10px;
+}
+
+.command-list-item {
+    cursor: help;
+}
+
+.command-list-item:hover {
+    background-color: #ececec;
+}
+
+.command-list-item .command-name {
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+pre {
+    margin-left: 10px;
+    border-radius: .25rem;
+    background-color: #ececec;
+    padding: 5px;
+}
+
+.modal.commandHelper table {
+    border-collapse: collapse;
+}
+
+.modal.commandHelper table th,
+.modal.commandHelper table td {
+    border: 1px solid black;
+    padding: 0.5rem;
+}
+
+.command-helper-content {
+    max-height: 65vh;
+    overflow-y: scroll;
+}
+
+.command-input {
+    flex: 1;
+    margin-top: 10px;
+}

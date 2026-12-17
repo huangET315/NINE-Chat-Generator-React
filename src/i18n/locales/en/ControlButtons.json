@@ -1,0 +1,14 @@
+{
+    "ControlButtons": {
+        "header": "Control Buttons",
+        "export": "Export Setting",
+        "import": "Import Setting",
+        "update": "Update Setting",
+        "fontSize": "Font Size ",
+
+        "play": "Play",
+        "pause": "Pause",
+        "resume": "Resume",
+        "stop": "Stop"
+    }
+}

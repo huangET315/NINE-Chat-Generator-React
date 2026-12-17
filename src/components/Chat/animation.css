@@ -1,0 +1,173 @@
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(1em);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animationWrapper {
+    position: relative;
+    overflow: hidden;
+    flex: 0 0 auto;
+}
+
+.fadeIn {
+    animation: 0.4s ease 0s 1 normal none running fadeIn;
+}
+
+.message {
+    padding-left: 0.8em;
+    padding-top: 0.8em;
+    display: flex;
+    animation: fadeIn 0.4s ease;
+}
+
+.message.pov {
+    padding-right: 0.8em;
+}
+
+.pov .username {
+    padding-left: 0;
+    padding-right: 0.8em;
+    text-align: right;
+}
+
+.system-message {
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto; 
+    padding: 1px 0.4em 1px 0.4em;
+    color: rgb(255, 255, 255);
+    font-size: 1.2em;
+    background-color: rgba(128, 128, 128, 0.5);
+    border-radius: 0.4em;
+    animation: fadeIn 0.4s ease;
+}
+
+.chat-box .avatar {
+    height: 4em;
+    width: 4em;
+    border-radius: 50%;
+    object-fit: cover;
+    display: inline-block;
+}
+
+.container {
+    width: 80%;
+    padding-left: 0.5em;
+    display: flex;
+    flex-direction: column;
+}
+
+.pov .container {
+    padding-left: 0;
+    padding-right: 0.58em;
+}
+
+
+.end-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transform: translateY(1.5em);
+    animation: fadeIn 0.5s ease-out forwards;
+    gap: 0.8em;
+}
+
+.end-line {
+    height: 1px;
+    background-color: #888;
+    width: 0;
+    animation: expandLine 0.5s ease-out forwards;
+    animation-delay: 0.2s;
+}
+
+.end-text {
+    color: #555;
+    font-weight: bold;
+    white-space: nowrap;
+    font-size: 1.2em;
+}
+
+@keyframes expandLineLeft {
+    from { width: 0; }
+    to { width: 3em; }
+}
+
+@keyframes expandLineRight {
+    from { width: 0; }
+    to { width: 3em; }
+}
+
+.left {
+    animation-name: expandLineLeft;
+}
+.right {
+    animation-name: expandLineRight;
+}
+
+.username {
+    font-size: 1.3em;
+    color: black;
+    font-weight: bold;
+    padding-left: 0.5em;
+}
+
+.chat-box .emote {
+    display: block;
+    width: 12em;
+    height: 12em;
+    animation: fadeIn 0.4s ease;
+    margin: 0.4em;
+}
+
+.chat-box .pov .emote {
+    margin-left: auto;
+}
+
+.bubble {
+    position: relative;
+    background-color: white;
+    border-radius: 0.8em;
+    padding: 0.65em 0.8em;
+    max-width: 80%;
+    font-family: sans-serif;
+    word-break: break-word; 
+    margin: 0.4em;
+    display: block;
+    width: fit-content;
+    animation: fadeIn 0.4s ease;
+    filter: drop-shadow(1px 1px rgba(0, 0, 0, 0.3));
+    white-space: break-spaces;
+}
+
+.bubble::after {
+    content: "";
+    position: absolute;
+    top: 0.4em;
+    left: -0.65em;
+    width: 0;
+    height: 0;
+    border: 0.8em solid transparent;
+    border-top-color: white;
+    border-bottom: 0;
+    margin-bottom: -0.8em;
+}
+
+.pov .bubble{
+    background-color: rgb(167, 80, 222);
+    color: white;
+    margin-left: auto;
+    margin-right: 0.8em;
+}
+
+.pov .bubble::after{
+    border-top-color: rgb(167, 80, 222);
+    left: unset;
+    right: -0.8em;
+}

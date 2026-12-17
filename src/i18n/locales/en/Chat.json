@@ -1,0 +1,13 @@
+{
+    "Chat": {
+        "banner": {
+            "defaultTitle": "Title",
+            "defaultSub": "Subtitle"
+        },
+        "typing": {
+            "text": "{typer} is typing",
+            "speakerSeperator": ", "
+        },
+        "end": "All messages have been confirmed"
+    }
+}

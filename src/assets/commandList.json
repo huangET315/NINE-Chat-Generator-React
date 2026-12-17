@@ -1,0 +1,124 @@
+{
+    "Version": "2.0",
+
+    "Categories": [
+        "Message",
+        "Setting",
+        "Control"
+    ],
+
+    "Commands": {
+        "speak": {
+            "category": "Message",
+            "description": "Commands.speak.description",
+            "parameters": {
+                "speakerID": {
+                    "type": "string",
+                    "forceSpeakerID": true,
+                    "description": "Commands.speak.parameters.speakerID.description",
+                    "example": "cat"
+                },
+                "content": {
+                    "type": "string",
+                    "description": "Commands.speak.parameters.content.description",
+                    "example": "Commands.speak.parameters.content.example"
+                },
+                "typingSeconds": {
+                    "type": "number",
+                    "description": "Commands.speak.parameters.typingSeconds.description",
+                    "example": 1
+                }
+            },
+            "notes": "Commands.speak.notes"
+        },
+        "emote": {
+            "category": "Message",
+            "description": "Commands.emote.description",
+            "parameters": {
+                "speakerID": {
+                    "type": "string",
+                    "forceSpeakerID": true,
+                    "description": "Commands.emote.parameters.speakerID.description",
+                    "example": "cat"
+                },
+                "emoteID": {
+                    "type": "string",
+                    "forceEmoteID": true,
+                    "description": "Commands.emote.parameters.emoteID.description",
+                    "example": "catSuprise"
+                }
+            }
+        },
+        "system": {
+            "category": "Message",
+            "description": "Commands.system.description",
+            "parameters": {
+                "content": {
+                    "type": "string",
+                    "description": "Commands.system.parameters.content.description",
+                    "example": "Commands.system.parameters.content.example"
+                }
+            }
+        },
+
+        "wait": {
+            "category": "Control",
+            "description": "Commands.wait.description",
+            "parameters": {
+                "seconds": {
+                    "type": "number",
+                    "description": "Commands.wait.parameters.seconds.description",
+                    "example": 1.5
+                }
+            }
+        },
+        
+        "setPOV": {
+            "category": "Setting",
+            "description": "Commands.setPOV.description",
+            "parameters": {
+                "speakerID": {
+                    "type": "string",
+                    "forceSpeakerID": true,
+                    "description": "Commands.setPOV.parameters.speakerID.description",
+                    "example": "cat"
+                }
+            },
+            "notes": "Commands.setPOV.notes"
+        },
+
+        "startTyping": {
+            "category": "Setting",
+            "description": "Commands.startTyping.description",
+            "parameters": {
+                "speakerID": {
+                    "type": "string",
+                    "forceSpeakerID": true,
+                    "description": "Commands.startTyping.parameters.speakerID.description",
+                    "example": "cat"
+                }
+            },
+            "notes": "Commands.startTyping.notes"
+        },
+        "stopTyping": {
+            "category": "Setting",
+            "description": "Commands.stopTyping.description",
+            "parameters": {
+                "speakerID": {
+                    "type": "string",
+                    "forceSpeakerID": true,
+                    "description": "Commands.stopTyping.parameters.speakerID.description",
+                    "example": "cat"
+                }
+            },
+            "notes": "Commands.stopTyping.notes"
+        },
+
+        "jumpTo": {
+            "category": "Control",
+            "description": "Commands.jumpTo.description",
+            "parameters": {},
+            "notes": "Commands.jumpTo.notes"
+        }
+    }
+}

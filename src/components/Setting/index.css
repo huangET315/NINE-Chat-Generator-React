@@ -1,0 +1,31 @@
+.setting-table,
+.setting-form-table
+{
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.setting-table th, 
+.setting-table td,
+.setting-form-table th,
+.setting-form-table td 
+{
+    border: 1px solid black;
+    padding: 0.5rem;
+    text-align: center;
+}
+
+.setting-table .avatar {
+    margin: 1rem;
+    width: 4rem;
+}
+
+.setting-table .emote {
+    margin: 1rem;
+    width: 6rem;
+}
+
+.setting-table-container {
+    max-height: 20rem;
+    overflow-y: scroll;
+}

@@ -1,0 +1,7 @@
+{
+    "CopyButton": {
+        "text": "复制",
+        "complete": "已复制",
+        "failed": "复制失败"
+    }
+}
