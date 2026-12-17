@@ -91,6 +91,12 @@ export default function ControlButtonGroup({ fontSize }) {
 
             <Config/>
 
+            <button
+                onClick={() => {window.open('https://github.com/huangET315/NINE-Chat-Generator-React/tree/master')}}
+            >
+                {get("ControlButtons.github")}
+            </button>
+
             <br/>
 
             <label>
