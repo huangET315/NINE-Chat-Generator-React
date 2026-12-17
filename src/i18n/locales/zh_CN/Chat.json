@@ -7,6 +7,7 @@
         "typing": {
             "text": "{typer} 正在输入",
             "speakerSeperator": "、"
-        }
+        },
+        "end": "已确认所有消息"
     }
 }
