@@ -1,0 +1,1 @@
+This is a branch dedicated to host github-page for NINE-Chat-Generator-React. See the [master branch](https://github.com/huangET315/NINE-Chat-Generator-React/tree/master) for more information. The tool itself could be accessed at https://huanget315.github.io/NINE-Chat-Generator-React/
