@@ -10,7 +10,7 @@ export default function SpeakerItem({ speaker, index, setIsFormOpen, setSelected
     const idb = idbCon.idb;
 
     const i18nCon = useContext(I18nContext);
-    const i18n = i18nCon.i18n;
+    const get = i18nCon.get;
 
     const avatarSrc = speaker.avatar ? URL.createObjectURL(speaker.avatar) : avatarPlaceholder;
 
@@ -58,22 +58,22 @@ export default function SpeakerItem({ speaker, index, setIsFormOpen, setSelected
         </td>
         <td>
             <button onClick={onClickEdit}>
-                Edit
+                {get("Setting.form.edit")}
             </button>
             <button onClick={onClickDelete}>
-                Delete
+                {get("Setting.form.delete")}
             </button>
             <button 
                 onClick={() => {onClickMove(true)}}
                 disabled={index === 0}
             >
-                Move Up
+                {get("Setting.form.moveUp")}
             </button>
             <button 
                 onClick={() => {onClickMove(false)}}
                 disabled={index >= idbCon.idbData.Speakers.length - 1}
             >
-                Move Down
+                {get("Setting.form.moveDown")}
             </button>
         </td>
     </tr>

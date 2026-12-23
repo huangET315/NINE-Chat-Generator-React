@@ -5,25 +5,25 @@ export default function CopyButton({ value }) {
     const i18nCon = useContext(I18nContext);
     const get = i18nCon.get;
 
-    const [text, setText] = useState(get("CopyButton.text"));
+    const [textKey, setTextKey] = useState("CopyButton.text");
     const [color, setColor] = useState("--regular-border-color");
 
     const timeouts = [];
 
     function reset() {
-        setText(get("CopyButton.text"));
+        setTextKey("CopyButton.text");
         setColor("--regular-border-color");
     }
 
     function onComplete() {
-        setText(get("CopyButton.complete"));
+        setTextKey("CopyButton.complete");
         setColor("--complete-border-color");
 
         setTimeout(reset, 3000);
     }
 
     function onFail() {
-        setText(get("CopyButton.fail"));
+        setTextKey("CopyButton.fail");
         setColor("--fail-border-color");
 
         setTimeout(reset, 3000);
@@ -51,7 +51,7 @@ export default function CopyButton({ value }) {
             onClick={onClick}
             className="copy-button"
         >
-            {text}
+            {get(textKey)}
         </button>
     )
 }
