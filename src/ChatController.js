@@ -138,12 +138,18 @@ export class ChatController {
                 jumpTo = i;
             }
             if (command.name === "speak") {
-                commands.splice(i, 1, 
-                    {name: "startTyping", parameters: [command.parameters[0]]},
-                    {name: "wait", parameters: [command.parameters[2]]},
-                    {name: "stopTyping", parameters: [command.parameters[0]]},
-                    {name: "_sendMessage", parameters: [command.parameters[0], command.parameters[1]]}
-                )
+                if (command.parameters[2] <= 0) {
+                    commands.splice(i, 1, 
+                        {name: "_sendMessage", parameters: [command.parameters[0], command.parameters[1]]}
+                    )
+                } else {
+                    commands.splice(i, 1, 
+                        {name: "startTyping", parameters: [command.parameters[0]]},
+                        {name: "wait", parameters: [command.parameters[2]]},
+                        {name: "stopTyping", parameters: [command.parameters[0]]},
+                        {name: "_sendMessage", parameters: [command.parameters[0], command.parameters[1]]}
+                    )
+                }
             }
         }
 
