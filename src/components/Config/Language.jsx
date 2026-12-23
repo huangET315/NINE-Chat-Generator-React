@@ -1,5 +1,6 @@
 import { I18nContext } from "../../contexts/I18nContextProvider";
 import { useContext } from "react";
+import globe from "../../assets/svg/globe.svg"
 
 export default function Language() {
     const i18nCon = useContext(I18nContext);
@@ -34,7 +35,7 @@ export default function Language() {
             </tr>
             <tr className="half underline">
                 <td>
-                    {get("Config.language.language")}
+                    <img className="svgIcon" src={globe} /> {get("Config.language.language")}
                 </td>
                 <td>
                     <label>

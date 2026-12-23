@@ -7,7 +7,10 @@ import "./index.css"
 import Language from "./Language";
 import Storage from "./Storage";
 
+import gear from "../../assets/svg/gear.svg"
+
 ReactModal.setAppElement("#root")
+
 
 export default function Config() {
     const [isOpen, setIsOpen] = useState(false);
@@ -18,7 +21,7 @@ export default function Config() {
     return (
         <>
             <button onClick={() => {setIsOpen(true)}}>
-                {get("Config.button")}
+                <img className="svgIcon" src={gear} role="img"/> {get("Config.button")}
             </button>
 
             <ReactModal 
